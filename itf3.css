@@ -1,0 +1,140 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+.bg-cont{
+    display: flex;
+    gap: 25px;
+}
+.container{
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 550px;
+    width: 100%;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+}
+h2{
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 50px;
+    font-weight: normal;
+    color: #a09d9d;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-weight: bold;
+    margin: 10px 0 15px;
+}
+#signupEmail, #signupPassword{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.btn{
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 5px;
+    max-width: 160px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 200px;
+    transition: background-color 0.3s;
+}
+.btn2{
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 5px;
+    max-width: 160px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 200px;
+    transition: background-color 0.3s;
+}
+.btn:hover{
+    background-color: #004d40;
+}
+#sign2{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    margin-top: 20px;
+}
+#sign{
+    text-align: center;
+    font-size: 17px;
+}
+#sig{
+    font-size: 14px;
+    margin-top: 20px;
+}
+footer{
+    position: fixed;
+    margin-top: 389px;
+    background-color: #faf7f7;
+    align-items: center;
+    justify-content: center;
+    margin-left: -30px;
+    width: 530px;
+    text-align: center;
+    font-size: 14px;
+}
+.captcha{
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f7f7f7;
+    max-width: 300px;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+#cap{
+    color: #5f5d5d;
+}
+.checkbox{
+    width: 30px;
+    height: 30px;
+}
+img{
+    margin-left: 60px;
+}
+a{
+    text-decoration: none;
+    color: blue;
+}
+#str{
+    border-radius: 50%;
+    background-color: darkred;
+    color: whitesmoke;
+    padding: 5px;
+}
+.alert{
+    background-color: rgb(238, 159, 159);
+    color: rgb(163, 41, 41);
+    border-radius: 4px;
+    padding: 10px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    font-size: 13px;
+}
+.Password{
+    margin-top: 18px;
+}
+#pee{
+    font-size: 14px;
+}
